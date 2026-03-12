@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Abhishek R – Entry-level Web Developer skilled in HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL." />
+  <title>Abhishek R | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========= NAVBAR ========= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Abhishek Rajan<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========= HERO ========= -->
+  <section class="hero" id="home">
+    <div class="hero-bg-blur blur-1"></div>
+    <div class="hero-bg-blur blur-2"></div>
+    <div class="hero-container">
+      <div class="hero-content" data-aos="fade-right">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for work
+        </div>
+        <h1 class="hero-name">Hi, I'm <span class="gradient-text">Abhishek </span></h1>
+        <h2 class="hero-title">Web Developer</h2>
+        <p class="hero-desc">
+          Entry-level Web Developer skilled in HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.
+          Passionate about building responsive and scalable web applications.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="https://github.com/abhishekrajan1008" target="_blank" rel="noopener" class="btn btn-outline">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <!-- <a href="resume.pdf" download class="btn btn-ghost">
+            <i class="fas fa-download"></i> Download Resume
+          </a> -->
+        </div>
+        <div class="hero-stats-premium">
+          <div class="stat-card">
+            <span class="stat-card-num">2+</span>
+            <span class="stat-card-label">Projects</span>
+            <div class="stat-card-line"></div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-num">6+</span>
+            <span class="stat-card-label">Technologies</span>
+            <div class="stat-card-line"></div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-num">1</span>
+            <span class="stat-card-label">Certification</span>
+            <div class="stat-card-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-illustration" data-aos="fade-left">
+        <div class="illustration-wrapper">
+          <div class="code-window">
+            <div class="window-bar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="window-title">portfolio.js</span>
+            </div>
+            <div class="code-content">
+              <div class="code-line"><span class="token-keyword">const</span> <span class="token-var">developer</span>
+                <span class="token-op">=</span> <span class="token-punct">{</span>
+              </div>
+              <div class="code-line pl-2"><span class="token-prop">name</span><span class="token-punct">:</span> <span
+                  class="token-string">"Abhishek R"</span><span class="token-punct">,</span></div>
+              <div class="code-line pl-2"><span class="token-prop">role</span><span class="token-punct">:</span> <span
+                  class="token-string">"Web Developer"</span><span class="token-punct">,</span></div>
+              <div class="code-line pl-2"><span class="token-prop">skills</span><span class="token-punct">:</span> <span
+                  class="token-punct">[</span></div>
+              <div class="code-line pl-3"><span class="token-string">"HTML"</span><span class="token-punct">,</span>
+                <span class="token-string">"CSS"</span><span class="token-punct">,</span>
+              </div>
+              <div class="code-line pl-3"><span class="token-string">"JavaScript"</span><span
+                  class="token-punct">,</span></div>
+              <div class="code-line pl-3"><span class="token-string">"PHP"</span><span class="token-punct">,</span>
+                <span class="token-string">"MySQL"</span>
+              </div>
+              <div class="code-line pl-2"><span class="token-punct">],</span></div>
+              <div class="code-line pl-2"><span class="token-prop">available</span><span class="token-punct">:</span>
+                <span class="token-bool">true</span>
+              </div>
+              <div class="code-line"><span class="token-punct">};</span></div>
+              <div class="code-line mt-1"><span class="cursor-blink">|</span></div>
+            </div>
+          </div>
+          <div class="floating-badge badge-html"><i class="fab fa-html5"></i> HTML5</div>
+          <div class="floating-badge badge-css"><i class="fab fa-css3-alt"></i> CSS3</div>
+          <div class="floating-badge badge-js"><i class="fab fa-js"></i> JS</div>
+          <div class="floating-badge badge-php"><i class="fab fa-php"></i> PHP</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========= ABOUT ========= -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-col" data-aos="fade-right">
+          <div class="about-image-wrapper">
+            <img src="image\a img.png" alt="Abhishek R" class="about-profile-img" />
+            <div class="avatar-exp-badge">
+              <i class="fas fa-code"></i>
+              <div>
+                <span class="exp-num">Entry</span>
+                <span class="exp-label">Level Dev</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content-col" data-aos="fade-left">
+          <h3 class="about-heading">A Passionate <span class="gradient-text">Web Developer</span></h3>
+          <p class="about-text">
+            I am an entry-level Web Developer with strong knowledge in HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.
+            I enjoy building responsive websites and full-stack web applications that solve real-world problems.
+          </p>
+          <p class="about-text">
+            With a Bachelor's degree in Computer Science from CMS College of Science and Commerce, I'm ready to bring
+            fresh ideas and a strong technical foundation to any development team.
+          </p>
+          <div class="info-cards">
+            <div class="info-card">
+              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="info-body">
+                <span class="info-label">Location</span>
+                <span class="info-value">Mettupalayam, Coimbatore, Tamil Nadu, India</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon"><i class="fas fa-envelope"></i></div>
+              <div class="info-body">
+                <span class="info-label">Email</span>
+                <a href="mailto:abhishekrajan1008@gmail.com" class="info-value link">abhishekrajan1008@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon"><i class="fas fa-phone"></i></div>
+              <div class="info-body">
+                <span class="info-label">Phone</span>
+                <a href="tel:9025056515" class="info-value link">9025056515</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= SKILLS ========= -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-categories" data-aos="fade-up">
+
+        <!-- Frontend -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-pills">
+            <div class="skill-pill">
+              <i class="fab fa-html5" style="color:#E44D26"></i> HTML5
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-pill">
+              <i class="fab fa-css3-alt" style="color:#1572B6"></i> CSS3
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-pill">
+              <i class="fab fa-js" style="color:#F7DF1E"></i> JavaScript
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-pill">
+              <i class="fab fa-bootstrap" style="color:#7952B3"></i> Bootstrap
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="80"></div>
+              </div>
+            </div>
+            <!-- <div class="skill-pill">
+              <i class="fas fa-code" style="color:#0769AD"></i> jQuery
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="70"></div>
+              </div>
+            </div> -->
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-pills">
+            <div class="skill-pill">
+              <i class="fab fa-php" style="color:#777BB4"></i> PHP
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="72"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-pills">
+            <div class="skill-pill">
+              <i class="fas fa-database" style="color:#00758F"></i> MySQL
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-pills">
+            <div class="skill-pill">
+              <i class="fab fa-git-alt" style="color:#F05032"></i> Git
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-pill">
+              <i class="fab fa-github" style="color:#24292e"></i> GitHub
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-chart-bar" style="color:#F2C811"></i> Power BI
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="60"></div>
+              </div>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-file-word" style="color:#2B579A"></i> MS Office
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" data-width="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Concepts -->
+        <div class="skill-category skill-category-wide">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Concepts</h3>
+          </div>
+          <div class="concept-tags">
+            <span class="concept-tag"><i class="fas fa-mobile-alt"></i> Responsive Web Design</span>
+            <span class="concept-tag"><i class="fas fa-check-circle"></i> Form Validation</span>
+            <span class="concept-tag"><i class="fas fa-sync-alt"></i> CRUD Operations</span>
+            <span class="concept-tag"><i class="fas fa-link"></i> Database Integration</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= PROJECTS ========= -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img">
+            <div class="project-img-overlay">
+              <div class="project-icon-large">
+                <i class="fas fa-building"></i>
+              </div>
+            </div>
+            <div class="project-number">01</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+              <span class="tag">Bootstrap</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+            </div>
+            <h3 class="project-title">Hostel Management System</h3>
+            <ul class="project-features">
+              <li><i class="fas fa-check-circle"></i> Student registration system</li>
+              <li><i class="fas fa-check-circle"></i> Room allocation system</li>
+              <li><i class="fas fa-check-circle"></i> Admin dashboard</li>
+              <li><i class="fas fa-check-circle"></i> MySQL database integration</li>
+              <li><i class="fas fa-check-circle"></i> Responsive UI</li>
+            </ul>
+            <div class="project-btn-row">
+              <a href="#" class="btn btn-primary btn-sm">
+                <i class="fas fa-external-link-alt"></i> View Project
+              </a>
+              <a href="https://github.com/abhishekrajan1008" target="_blank" rel="noopener"
+                class="btn btn-outline btn-sm">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img project-img-2">
+            <div class="project-img-overlay">
+              <div class="project-icon-large">
+                <i class="fas fa-globe"></i>
+              </div>
+            </div>
+            <div class="project-number">02</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span>
+              <span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+            </div>
+            <h3 class="project-title">SoftEver IT Solutions Website</h3>
+            <ul class="project-features">
+              <li><i class="fas fa-check-circle"></i> Contact form validation</li>
+              <li><i class="fas fa-check-circle"></i> Services page UI</li>
+              <li><i class="fas fa-check-circle"></i> Smooth scrolling animations</li>
+              <li><i class="fas fa-check-circle"></i> Mobile responsive layout</li>
+            </ul>
+            <div class="project-btn-row">
+              <a href="http://softeveritsolutions.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fas fa-external-link-alt"></i> Live Website
+              </a>
+              <a href="https://github.com/abhishekrajan1008" target="_blank" rel="noopener"
+                class="btn btn-outline btn-sm">
+                <i class="fas fa-code"></i> View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= EDUCATION ========= -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My academic journey</span>
+        <h2 class="section-title">Edu<span class="gradient-text">cation</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2022 – 2025</div>
+            <h3 class="timeline-degree">Bachelor of Computer Science</h3>
+            <p class="timeline-school"><i class="fas fa-university"></i> CMS College of Science and Commerce</p>
+            <div class="timeline-score">
+              <i class="fas fa-star"></i> Score: <strong>65%</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"><i class="fas fa-school"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2021 – 2022</div>
+            <h3 class="timeline-degree">Higher Secondary Certificate (HSC)</h3>
+            <p class="timeline-school"><i class="fas fa-university"></i> Government Higher Secondary School, Sirumugai
+            </p>
+            <div class="timeline-score">
+              <i class="fas fa-star"></i> Score: <strong>60%</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-book"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2019 – 2020</div>
+            <h3 class="timeline-degree">Secondary School Leaving Certificate</h3>
+            <p class="timeline-school"><i class="fas fa-university"></i> Government Higher Secondary School, Sirumugai
+            </p>
+            <div class="timeline-score">
+              <i class="fas fa-star"></i> Score: <strong>67%</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CERTIFICATIONS ========= -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifi<span class="gradient-text">cations</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card" data-aos="fade-up">
+          <div class="cert-icon-wrap">
+            <i class="fas fa-chart-bar"></i>
+          </div>
+          <div class="cert-glow"></div>
+          <div class="cert-badge"><i class="fas fa-certificate"></i> Value Addition Program</div>
+          <h3 class="cert-title">Data Visualization</h3>
+          <ul class="cert-topics">
+            <li><i class="fas fa-check"></i> Data visualization fundamentals</li>
+            <li><i class="fas fa-check"></i> Basic Power BI</li>
+          </ul>
+          <div class="cert-footer">
+            <span class="cert-type"><i class="fas fa-award"></i> Academic Certification</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CONTACT ========= -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info-col" data-aos="fade-right">
+          <h3 class="contact-sub-heading">Let's build something amazing together</h3>
+          <p class="contact-intro">
+            I'm currently open to new opportunities. Whether you have a project in mind,
+            a question, or just want to say hi — my inbox is always open!
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <a href="tel:9025056515" class="contact-item-value">9025056515</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <a href="mailto:abhishekrajan1008@gmail.com" class="contact-item-value">abhishekrajan1008@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Mettupalayam, Coimbatore, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/abhishekrajan1008" target="_blank" rel="noopener" class="social-icon-btn"
+              title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/abhishek-r" target="_blank" rel="noopener" class="social-icon-btn"
+              title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:abhishekrajan1008@gmail.com" class="social-icon-btn" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-col" data-aos="fade-left">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nameInput">Full Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="nameInput" name="name" placeholder="Abhishek" required />
+              </div>
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="emailInput">Email Address</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="emailInput" name="email" placeholder="abhishek@example.com" required />
+              </div>
+              <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment-alt"></i>
+                <textarea id="messageInput" name="message" placeholder="Hi Abhishek, I'd like to discuss..." rows="5"
+                  required></textarea>
+              </div>
+              <span class="field-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= FOOTER ========= -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Abhishek Rajan<span class="logo-bracket">/&gt;</span>
+      </div>
+      <!-- <p class="footer-copy">© 2026 <strong>Abhishek R</strong>. Built with HTML, CSS &amp; JavaScript.</p> -->
+      <div class="footer-social">
+        <a href="https://github.com/abhishekrajan1008" target="_blank" rel="noopener" class="footer-icon"
+          title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/abhishek-r" target="_blank" rel="noopener" class="footer-icon"
+          title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:abhishekrajan1008@gmail.com" class="footer-icon" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
